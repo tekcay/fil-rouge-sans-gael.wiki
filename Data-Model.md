@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/1063032121297473567/1063391742981832744/DataModel.png)
